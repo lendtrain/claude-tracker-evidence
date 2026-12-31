@@ -49,7 +49,14 @@ Anthropic's [Trust Center subprocessor list](https://trust.anthropic.com/subproc
 
 ## After the deletion request
 
-The individual requested deletion of the Claude consumer account and data on September 12, 2026, and received account-deletion confirmation on September 28 with personal-data deletion subject to the provider's retention periods. The email itself remains private; this is a paraphrased chronology.
+The individual requested deletion of the Claude consumer account and data on September 12, 2026, and received account-deletion confirmation on September 28 with personal-data deletion subject to the provider's retention periods. These are direct redacted copies of the original email text, with recorded UTC timestamps:
+
+- [September 12 deletion request](evidence/2026-09-12-consumer-deletion-request.txt) (10:57:53 UTC). The historical request expressly excluded the separate Console/API account; it was not a request to erase all API use.
+- [September 28 account-deletion confirmation](evidence/2026-09-28-account-deletion-confirmation.txt) (20:13:01 UTC). The company confirmed the consumer account had been deleted; it did not state that all personal data was already erased.
+
+The original messages, full MIME headers and identifying details remain private. These text copies reproduce the relevant original message bodies, with identifying fields removed, not screenshots or a cryptographically signed email export.
+
+[Redacted Mac status and retained history record](evidence/mac-local-status.json): a read-only check on December 31 found the desktop app absent in the usual application locations and no Claude CLI on PATH or at the three checked executable locations. The retained local Claude Code history contains 4,032 timestamped entries, terminating August 1 UTC; residual local files still exist. A September-specific macOS unified-log removal search returned no matching rows. A contemporaneous September 9 archived work note documented preparation for deletion of hosted consumer data while explicitly preserving local files; it is not a record of an uninstall. The individual reports uninstalling Claude in September, but **the exact local application uninstall date is not independently established**. App absence now and a last retained history date are not proof of when or how it was removed. The historical consumer account deletion and the local software removal are separate events.
 
 The five subsequent cache records show a successful cached HTTP response, GIF signature and UUID-shaped `uu` value. **None of those five contains a specific Claude chat URL or a UUID-shaped `ui` value.** The records establish that tracking-related HTTP cache entries exist after the account-deletion confirmation, not that the old account remained active, that the identifiers still linked to it, or that old personal data had been retained beyond a particular retention period. A separate Anthropic [December fraud-prevention test notice](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) is not proof of this individual's inclusion in that separate test.
 

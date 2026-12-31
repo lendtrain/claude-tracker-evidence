@@ -1,0 +1,31 @@
+Source: Gmail text/plain MIME body, reproduced with personal identifying details redacted. Raw message headers, message IDs, tracking links, and address fields withheld. Line endings and trailing spaces normalized. UTC timestamp is Gmail's recorded message timestamp.
+Date (UTC): 2026-09-12T10:57:53.000Z
+From: [PERSON_REDACTED]
+To: Anthropic Privacy Team
+Subject: Claude.ai consumer data deletion request — preserve Anthropic Console and API keys
+
+Anthropic Privacy Team,
+
+I deleted my Claude.ai consumer account associated with [EMAIL_REDACTED].
+
+Please treat this email as a formal request to delete all personal data
+associated with my Claude.ai consumer use, including chats, projects,
+uploads, saved memory, Claude Code consumer sessions, account/profile
+information, and related consumer-product data, subject only to legally
+required retention.
+
+Please confirm:
+
+1. The effective date of the deletion request.
+2. Which categories of Claude.ai consumer data will be deleted.
+3. The expected completion timeframe.
+4. Any data Anthropic must retain, including the reason and applicable
+retention period.
+
+Important scope limitation: Please do not delete, disable, or modify my
+Anthropic Console organization, Console workspaces, API keys, API credits,
+API billing, or API access. This request applies exclusively to my deleted
+Claude.ai consumer account and its associated consumer data.
+
+Thank you,
+[NAME_REDACTED]

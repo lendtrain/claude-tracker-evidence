@@ -1,0 +1,12 @@
+Source: Gmail text/plain MIME body, reproduced with personal identifying details redacted. Raw message headers, message IDs, tracking links, and address fields withheld. Line endings and trailing spaces normalized. UTC timestamp is Gmail's recorded message timestamp.
+Date (UTC): 2026-09-28T20:13:01.000Z
+From: Anthropic Support
+To: [PERSON_REDACTED]
+Subject: Re: Claude.ai consumer data deletion request — preserve Anthropic Console and API keys
+
+Hi [NAME_REDACTED],
+
+ We're writing to confirm that your account associated with the email address you are writing in from has now been deleted, and your personal data will be deleted in accordance with our retention periods.
+
+ Best regards,
+ Joy

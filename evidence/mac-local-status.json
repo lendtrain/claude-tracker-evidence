@@ -1,0 +1,26 @@
+{
+  "observed_utc": "2026-12-31T23:00:31+00:00",
+  "desktop_and_cli_path_checks": {
+    "/Applications/Claude.app": "absent",
+    "$HOME/Applications/Claude.app": "absent",
+    "$HOME/.local/bin/claude": "absent",
+    "/opt/homebrew/bin/claude": "absent",
+    "/usr/local/bin/claude": "absent"
+  },
+  "cli_on_path": false,
+  "local_claude_residual_directory_exists": true,
+  "retained_history": {
+    "timestamped_records": 4032,
+    "first_record_utc": "2026-03-30",
+    "last_record_utc": "2026-08-01",
+    "source_sha256": "96e64fa72fc37ca1f89fb746d334fcc20927dc3f7fe9dca222fe94049013b601"
+  },
+  "september_unified_log_search": {
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-30",
+    "predicate": "Claude Desktop bundle identifier or /Applications/Claude.app AND removal, uninstall, trash or deletion words",
+    "matching_rows": 0,
+    "note": "No matching retained rows returned; log retention and search coverage are not complete proof."
+  },
+  "historical_uninstall_date_verified": false
+}

@@ -5,7 +5,7 @@ import collections, hashlib, json, pathlib, re
 from extract_mac import APPROVED_BEACON_KEYS
 
 root=pathlib.Path(__file__).resolve().parent.parent
-files={"README.md",".gitignore","data/mac_cache_redacted.jsonl","data/mac_summary.json","data/iphone_redacted.json","scripts/extract_mac.py","scripts/extract_iphone.py","scripts/verify_release.py"}
+files={"README.md",".gitignore","data/mac_cache_redacted.jsonl","data/mac_summary.json","data/iphone_redacted.json","scripts/extract_mac.py","scripts/extract_iphone.py","scripts/verify_release.py","evidence/2026-09-12-consumer-deletion-request.txt","evidence/2026-09-28-account-deletion-confirmation.txt","evidence/mac-local-status.json"}
 hex64=re.compile(r"[0-9a-f]{64}")
 hash_rows=(root/"PACKAGE_SHA256SUMS.txt").read_text().splitlines()
 seen=set()
@@ -73,6 +73,19 @@ for row in i["blocked_dns_rows"]:
     assert row["observed_utc"]=="2026-12-31T19:24:59+00:00"
 assert {r["query_type_code"] for r in i["blocked_dns_rows"]}=={1,2,16}
 assert all(hex64.fullmatch(v) for v in i["original_sha256_commitments"].values())
+# Verify the redacted deletion chronology and bounded local state.
+request=(root/"evidence/2026-09-12-consumer-deletion-request.txt").read_text()
+confirmation=(root/"evidence/2026-09-28-account-deletion-confirmation.txt").read_text()
+assert "2026-09-12T10:57:53.000Z" in request and "[EMAIL_REDACTED]" in request
+assert "This request applies exclusively to my deleted" in request and "API billing, or API access" in request
+assert "2026-09-28T20:13:01.000Z" in confirmation and "your personal data will be deleted in accordance with our retention periods" in confirmation
+local=json.loads((root/"evidence/mac-local-status.json").read_text())
+assert local["historical_uninstall_date_verified"] is False
+assert all(v=="absent" for v in local["desktop_and_cli_path_checks"].values())
+assert local["cli_on_path"] is False and local["local_claude_residual_directory_exists"] is True
+assert local["retained_history"]["timestamped_records"]==4032 and local["retained_history"]["last_record_utc"]=="2026-08-01"
+assert hex64.fullmatch(local["retained_history"]["source_sha256"])
+assert local["september_unified_log_search"]["matching_rows"]==0
 # Scan release surfaces for accidental values rather than generic key names.
 for name in files:
     if name.startswith("scripts/"):continue
