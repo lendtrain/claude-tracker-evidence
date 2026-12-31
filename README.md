@@ -1,6 +1,6 @@
 # Observed Claude/Sift tracking requests: redacted forensic evidence
 
-**Private review copy — not yet approved for public release.** This is a device-side forensic analysis of one individual's preserved browser cache and iPhone network activity on December 31, 2026. The raw files remain offline and private. No account credentials, conversation content or titles, complete conversation URLs, device-fingerprint values, IP addresses, raw cookies, or identifying contact information are included here.
+**Public redacted evidence release.** This is a device-side forensic analysis of one individual's preserved browser cache and iPhone network activity on December 31, 2026. The raw files remain offline and private. No account credentials, conversation content or titles, complete conversation URLs, device-fingerprint values, IP addresses, raw cookies, or identifying contact information are included here.
 
 ## Findings at a glance
 
