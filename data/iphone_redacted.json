@@ -1,0 +1,47 @@
+{
+  "blocked_dns_rows": [
+    {
+      "domain": "s-cdn.anthropic.com",
+      "observed_utc": "2026-12-31T19:24:59+00:00",
+      "query_type_code": 1,
+      "status": 5
+    },
+    {
+      "domain": "s-cdn.anthropic.com",
+      "observed_utc": "2026-12-31T19:24:59+00:00",
+      "query_type_code": 2,
+      "status": 5
+    },
+    {
+      "domain": "s-cdn.anthropic.com",
+      "observed_utc": "2026-12-31T19:24:59+00:00",
+      "query_type_code": 16,
+      "status": 5
+    }
+  ],
+  "early_report": {
+    "bundle_id": "com.atebits.Tweetie2",
+    "context": "anthropic.com",
+    "domain": "s-cdn.anthropic.com",
+    "first_observed_utc": "2026-12-31T15:12:25+00:00",
+    "hits": 6,
+    "initiated_type": "AppInitiated",
+    "last_observed_utc": "2026-12-31T16:13:53+00:00",
+    "type": "networkActivity"
+  },
+  "later_report": {
+    "bundle_id": "com.atebits.Tweetie2",
+    "context": "anthropic.com",
+    "domain": "s-cdn.anthropic.com",
+    "first_observed_utc": "2026-12-31T15:12:25+00:00",
+    "hits": 7,
+    "initiated_type": "AppInitiated",
+    "last_observed_utc": "2026-12-31T19:25:02+00:00",
+    "type": "networkActivity"
+  },
+  "note": "Later aggregate record was read from the subsequent original App Privacy Report export; snapshots overlap (6 then 7, not 13). Timestamps truncated to whole seconds; blocked DNS lookups do not establish data transmission.",
+  "original_sha256_commitments": {
+    "blocked_dns_export": "1c50d8bafe96e327327fc1f1e111100166e132f692791f6c357974a45ff5c019",
+    "early_app_privacy_export": "62046b37a3124b2e36ed2ccf9f152fb68a68bc253723199295c6c039a415e2bc"
+  }
+}

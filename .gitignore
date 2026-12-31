@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+raw/
+manifest.json
+*.ndjson
+*.zip
+*.pdf
+*.png
+*.jpg
+.env

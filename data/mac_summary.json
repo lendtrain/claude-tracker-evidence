@@ -1,0 +1,34 @@
+{
+  "beacon_query_key_count_distribution": {
+    "77": 2,
+    "78": 33,
+    "79": 14
+  },
+  "beacons_by_response_month_utc": {
+    "2026-05": 2,
+    "2026-09": 42,
+    "2026-11": 1,
+    "2026-12": 4
+  },
+  "beacons_http_200_and_gif_and_sift_literal": 49,
+  "beacons_non_generic_title": 37,
+  "beacons_specific_chat_url": 9,
+  "beacons_ui_uuid_shaped": 40,
+  "beacons_uu_uuid_shaped": 49,
+  "beacons_with_both_chat_url_and_non_generic_title": 9,
+  "beacons_with_browser_user_agent": 49,
+  "beacons_with_screen_fields": 49,
+  "cached_gif_beacons": 49,
+  "cached_javascript_resources": 3,
+  "manifest_entries": 52,
+  "original_manifest_sha256": "72f1aad366bcfcef1dfa9dddfdd8083738614a31d63d3a5dcc59c624810e5e63",
+  "post_confirmation_beacons": 5,
+  "post_confirmation_beacons_by_date_utc": {
+    "2026-11-04": 1,
+    "2026-12-19": 4
+  },
+  "post_confirmation_specific_chat_urls": 0,
+  "post_confirmation_ui_uuid_shaped": 0,
+  "post_confirmation_uu_uuid_shaped": 5,
+  "verified_source_digests": 52
+}
